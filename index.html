@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oferta Super Condição de Natal | Central de Voos</title>
-<meta name="description" content="A oferta da Super Condição de Natal da Central de Voos: 2 anos de Comunidade VIP, Plataforma, Workshop e 4 bônus por R$ 397. Vagas a partir das 19h.">
+<title>Oferta Super Condição de Ano-Novo | Central de Voos</title>
+<meta name="description" content="A oferta da Super Condição de Ano-Novo da Central de Voos: 2 anos de Comunidade VIP, Plataforma, Workshop e 4 bônus por R$ 397. Vagas a partir das 19h.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
-<meta property="og:title" content="A Super Condição de Natal chegou">
+<meta property="og:title" content="A Super Condição de Ano-Novo chegou">
 <meta property="og:description" content="2 anos de Comunidade VIP, Plataforma, Workshop e 4 bônus por R$ 397. Vagas a partir das 19h.">
 <meta property="og:url" content="https://centraldevoos.com/black-especial/">
 <meta name="theme-color" content="#050506">
@@ -58,7 +58,7 @@ section { position: relative; }
 .com-botao .estado[data-estado="aberto"] .btn { display: flex; }
 
 /* Faixa */
-.faixa { background: linear-gradient(90deg, #a5122a, #d42a3c, #a5122a); color: #fff8e6; overflow: hidden; white-space: nowrap; position: relative; z-index: 3; }
+.faixa { background: linear-gradient(90deg, #f2b01e, var(--gold-2), #f2b01e); color: var(--on-gold); overflow: hidden; white-space: nowrap; position: relative; z-index: 3; }
 .faixa-trilho { display: inline-flex; gap: 22px; padding: 9px 0; font-weight: 700; font-size: 14px; animation: corre 40s linear infinite; }
 .faixa-trilho i { font-style: normal; opacity: .6; }
 @keyframes corre { to { transform: translateX(-50%); } }
@@ -175,7 +175,7 @@ section { position: relative; }
 .tag { display: inline-block; vertical-align: 2px; margin-right: 8px; padding: 2px 7px; border-radius: 6px; background: var(--gold); color: #1a1406; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 
 .caixa { position: sticky; top: 24px; border-radius: 20px; border: 1.5px solid rgba(255, 200, 61, .8); background: linear-gradient(180deg, #1b170c, var(--card) 50%); padding: 36px 26px 24px; box-shadow: 0 0 70px -20px var(--gold-glow); text-align: center; }
-.caixa .aba { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 6px 14px; border-radius: 8px; background: #c41e3a; color: #fff8e6; box-shadow: 0 0 0 1.5px var(--gold); font-size: 12px; font-weight: 800; letter-spacing: .1em; }
+.caixa .aba { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 6px 14px; border-radius: 8px; background: var(--gold); color: var(--on-gold); font-size: 12px; font-weight: 800; letter-spacing: .1em; }
 .calculo { border-radius: 14px; background: rgba(0, 0, 0, .35); border: 1px solid var(--linha); padding: 14px 16px; text-align: left; font-size: 15px; }
 .calculo p { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; color: var(--muted); }
 .calculo p b { color: var(--ink); font-weight: 700; white-space: nowrap; }
@@ -405,14 +405,21 @@ footer p + p { margin-top: 8px; }
   .caixa .por { font-size: 46px; }
   .barra .txt b, .barra .hora b { font-size: 17px; }
 }
+
+/* Ano-Novo: fogos dourados parados, atrás de tudo no topo */
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .55; background-repeat: no-repeat;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='100' cy='100' r='98'%3E%3Cstop offset='.12' stop-color='%23ffc83d' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23ffc83d'/%3E%3C/radialGradient%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath stroke='url(%23g)' stroke-width='.9' d='M116 100L196 100M116 103L164 111M115 106L184 132M114 107L165 132M113 110L172 154M111 111L150 150M109 113L151 169M108 114L137 162M106 115L129 178M103 116L115 167M101 116L105 194M100 116L99 169M96 116L78 190M95 115L76 166M92 114L53 183M91 113L62 155M89 111L38 161M88 110L49 143M86 108L25 144M85 105L34 123M84 103L7 120M84 102L35 109M84 99L11 95M84 97L36 88M85 94L23 70M86 93L40 70M87 90L23 43M88 89L54 55M90 87L46 33M92 86L65 42M94 85L65 17M96 84L85 36M99 84L95 11M101 84L106 29M103 84L118 12M105 85L124 32M108 86L144 24M110 87L139 48M111 89L161 38M112 90L152 58M114 92L184 55M115 94L167 70M115 96L185 76M116 98L163 92'/%3E%3Cpath stroke='%23ffe9ad' stroke-width='2.6' d='M196 100h0M164 111h0M184 132h0M165 132h0M172 154h0M150 150h0M151 169h0M137 162h0M129 178h0M115 167h0M105 194h0M99 169h0M78 190h0M76 166h0M53 183h0M62 155h0M38 161h0M49 143h0M25 144h0M34 123h0M7 120h0M35 109h0M11 95h0M36 88h0M23 70h0M40 70h0M23 43h0M54 55h0M46 33h0M65 42h0M65 17h0M85 36h0M95 11h0M106 29h0M118 12h0M124 32h0M144 24h0M139 48h0M161 38h0M152 58h0M184 55h0M167 70h0M185 76h0M163 92h0'/%3E%3C/g%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='100' cy='100' r='98'%3E%3Cstop offset='.12' stop-color='%23d9d2c0' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23d9d2c0'/%3E%3C/radialGradient%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath stroke='url(%23g)' stroke-width='.9' d='M116 100L197 100M116 103L171 116M115 105L191 131M114 107L165 132M113 110L166 150M111 112L146 147M110 113L151 167M107 114L130 157M107 115L138 184M103 116L112 162M101 116L104 189M99 116L96 171M98 116L86 195M95 115L78 166M92 114L54 182M90 113L59 153M88 111L38 160M87 109L39 143M86 108L18 146M85 106L40 126M84 104L14 121M84 101L30 105M84 100L9 97M84 97L32 87M85 94L13 67M86 92L40 67M87 91L34 51M89 89L55 55M90 88L41 29M92 86L67 39M94 85L63 12M97 84L88 39M99 84L94 4M100 84L101 34M103 84L115 9M105 85L125 29M107 86L137 24M109 87L137 45M111 89L163 36M112 90L149 60M114 92L176 55M115 94L166 73M115 96L183 76M116 99L162 97'/%3E%3Cpath stroke='%23fffaf0' stroke-width='2.6' d='M197 100h0M171 116h0M191 131h0M165 132h0M166 150h0M146 147h0M151 167h0M130 157h0M138 184h0M112 162h0M104 189h0M96 171h0M86 195h0M78 166h0M54 182h0M59 153h0M38 160h0M39 143h0M18 146h0M40 126h0M14 121h0M30 105h0M9 97h0M32 87h0M13 67h0M40 67h0M34 51h0M55 55h0M41 29h0M67 39h0M63 12h0M88 39h0M94 4h0M101 34h0M115 9h0M125 29h0M137 24h0M137 45h0M163 36h0M149 60h0M176 55h0M166 73h0M183 76h0M162 97h0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 300px, 190px; background-position: right -80px top -70px, left -70px bottom 20px; }
+.fg { width: 1.05em; height: 1.05em; display: inline-block; vertical-align: -.16em; margin-right: .35em; }
+@media (max-width: 640px) { .hero::after { background-size: 184px, 126px; background-position: right -66px top -54px, left -52px top 4px; } }
 </style>
 </head>
 <body>
 
 <div class="faixa" aria-hidden="true"><div class="faixa-trilho">
-  <span>🎄 A Super Condição de Natal chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
-  <span>🎄 A Super Condição de Natal chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
-  <span>🎄 A Super Condição de Natal chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
+  <span><svg class="fg" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5v4M10 14.5v4M1.5 10h4M14.5 10h4M4 4l2.8 2.8M13.2 13.2L16 16M16 4l-2.8 2.8M6.8 13.2L4 16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>A Super Condição de Ano-&#8288;Novo chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
+  <span><svg class="fg" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5v4M10 14.5v4M1.5 10h4M14.5 10h4M4 4l2.8 2.8M13.2 13.2L16 16M16 4l-2.8 2.8M6.8 13.2L4 16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>A Super Condição de Ano-&#8288;Novo chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
+  <span><svg class="fg" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5v4M10 14.5v4M1.5 10h4M14.5 10h4M4 4l2.8 2.8M13.2 13.2L16 16M16 4l-2.8 2.8M6.8 13.2L4 16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>A Super Condição de Ano-&#8288;Novo chegou</span><i>✦</i><span>2 anos de acesso por R$ 397</span><i>✦</i><span>Garantia de 7 dias</span><i>✦</i><span>Vagas a partir das 19h</span><i>✦</i>
 </div></div>
 
 <div class="topo-hora js-topo-hora" aria-hidden="true"><span class="js-topo-txt">Vagas fechadas · abrem às 19h</span><b class="js-topo-relogio"></b></div>
@@ -444,9 +451,9 @@ footer p + p { margin-top: 8px; }
     <a class="logo" href="#" aria-label="Central de Voos"><img class="logo-globo" src="midia/logo-globo.png" alt="" width="40" height="40">Central de Voos</a>
     <div class="hero-grade">
       <div>
-        <p class="selo-topo sobe">🎄 A Super Condição de Natal chegou</p>
+        <p class="selo-topo sobe"><svg class="fg" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5v4M10 14.5v4M1.5 10h4M14.5 10h4M4 4l2.8 2.8M13.2 13.2L16 16M16 4l-2.8 2.8M6.8 13.2L4 16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>A Super Condição de Ano-&#8288;Novo chegou</p>
         <h1 class="sobe" style="--d:70ms"><span class="dourado">2 anos</span> de Comunidade VIP, Plataforma e Workshop por <span class="dourado js-preco">R$ 397</span></h1>
-        <p class="sub sobe" style="--d:140ms">Só o VIP estava <b>R$&nbsp;397 por ano</b>. Na Super Condição de Natal, pelo mesmo valor, você leva tudo: <b>2 anos de acesso completo</b>, com a Plataforma, o Workshop e 4 bônus.</p>
+        <p class="sub sobe" style="--d:140ms">Só o VIP estava <b>R$&nbsp;397 por ano</b>. Na Super Condição de Ano-&#8288;Novo, pelo mesmo valor, você leva tudo: <b>2 anos de acesso completo</b>, com a Plataforma, o Workshop e 4 bônus.</p>
         <div class="js-lugar-estado sobe" style="--d:210ms"></div>
         <div class="garantias sobe" style="--d:260ms">
           <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l5 2v4c0 3.2-2.2 5.6-5 7-2.8-1.4-5-3.8-5-7v-4z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Garantia de 7 dias</span>
@@ -457,7 +464,7 @@ footer p + p { margin-top: 8px; }
       <!-- A oferta impressa como um cartão de embarque -->
       <div class="embarque sobe" style="--d:160ms" aria-label="Resumo da oferta: 2 anos de Comunidade VIP, de R$ 3.058 por R$ 397">
         <div class="emb-corpo">
-          <div class="emb-topo"><span>CARTÃO DE EMBARQUE DE NATAL</span><img src="midia/logo-globo.png" alt="" width="26" height="26"></div>
+          <div class="emb-topo"><span>CARTÃO DE EMBARQUE DE ANO-&#8288;NOVO</span><img src="midia/logo-globo.png" alt="" width="26" height="26"></div>
           <div class="emb-rota">
             <div><b>BRA</b><small>Todo o Brasil</small></div>
             <div class="voo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="currentColor"/></svg></div>
@@ -465,7 +472,7 @@ footer p + p { margin-top: 8px; }
           </div>
           <div class="emb-tarifa">
             <div><small>TARIFA NORMAL</small><span class="de riscado js-ancora">R$ 3.058</span></div>
-            <div><small>TARIFA DE NATAL</small><span class="por"><sup>R$</sup><span class="js-preco-num">397</span></span></div>
+            <div><small>TARIFA DE ANO-&#8288;NOVO</small><span class="por"><sup>R$</sup><span class="js-preco-num">397</span></span></div>
           </div>
         </div>
         <div class="emb-canhoto" aria-hidden="true"><div class="codigo"></div></div>
@@ -490,7 +497,7 @@ footer p + p { margin-top: 8px; }
         <p class="valor">R$ 397 <small>por ano</small></p>
       </div>
       <div class="plano black sobe" style="--d:160ms">
-        <h3>Super Condição de Natal · tudo</h3>
+        <h3>Super Condição de Ano-&#8288;Novo · tudo</h3>
         <ul>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3L15 6.5" stroke="#ffc83d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>2 anos</b> de acesso</span></li>
           <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3L15 6.5" stroke="#ffc83d" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A Comunidade VIP no WhatsApp</span></li>
@@ -524,7 +531,7 @@ footer p + p { margin-top: 8px; }
 <section class="oferta" id="oferta" aria-labelledby="t-oferta">
   <div class="wrap">
     <p class="selo-topo sobe">A melhor condição que a Central de Voos já fez</p>
-    <h2 id="t-oferta" class="titulo sobe" style="--d:70ms">Tudo o que você leva na <span class="dourado">Super Condição de Natal</span></h2>
+    <h2 id="t-oferta" class="titulo sobe" style="--d:70ms">Tudo o que você leva na <span class="dourado">Super Condição de Ano-&#8288;Novo</span></h2>
     <div class="oferta-grade">
       <div class="sobe" style="--d:120ms">
         <div class="lista">
@@ -532,18 +539,18 @@ footer p + p { margin-top: 8px; }
           <div class="js-principais"></div>
         </div>
         <div class="lista">
-          <div class="lista-cab"><span class="dourado">+ Bônus exclusivos de Natal</span><span>Valor por ano</span></div>
+          <div class="lista-cab"><span class="dourado">+ Bônus exclusivos de Ano-&#8288;Novo</span><span>Valor por ano</span></div>
           <div class="js-bonus"></div>
         </div>
       </div>
-      <aside class="caixa sobe" style="--d:200ms" aria-label="Preço da Super Condição de Natal">
-        <span class="aba">🎄 SUPER CONDIÇÃO DE NATAL</span>
+      <aside class="caixa sobe" style="--d:200ms" aria-label="Preço da Super Condição de Ano-Novo">
+        <span class="aba"><svg class="fg" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5v4M10 14.5v4M1.5 10h4M14.5 10h4M4 4l2.8 2.8M13.2 13.2L16 16M16 4l-2.8 2.8M6.8 13.2L4 16" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" fill="none"/></svg>SUPER CONDIÇÃO DE ANO-&#8288;NOVO</span>
         <div class="calculo">
           <p>Tudo isso, por 1 ano<b class="js-soma">R$ 1.529</b></p>
           <p>Por 2 anos<b>× 2</b></p>
           <p class="igual">Valeria<b class="riscado js-ancora">R$ 3.058</b></p>
         </div>
-        <h3>Na Super Condição de Natal<span>2 anos de acesso completo, com todos os bônus</span></h3>
+        <h3>Na Super Condição de Ano-&#8288;Novo<span>2 anos de acesso completo, com todos os bônus</span></h3>
         <p class="parcela js-parcela">12x de R$ 40,80</p>
         <p class="por"><span class="js-ou">ou </span><sup>R$</sup><span class="js-preco-num">397</span></p>
         <p class="avista">à vista</p>
@@ -587,7 +594,7 @@ footer p + p { margin-top: 8px; }
 
 <section class="final" aria-labelledby="t-final">
   <div class="wrap">
-    <h2 id="t-final" class="sobe">A Super Condição de Natal é a melhor oferta que a Central de Voos já fez.</h2>
+    <h2 id="t-final" class="sobe">A Super Condição de Ano-&#8288;Novo é a melhor oferta que a Central de Voos já fez.</h2>
     <p class="lead sobe js-final-txt" style="--d:80ms">2 anos de Comunidade VIP, Plataforma, Workshop e 4 bônus por R$ 397.</p>
     <div class="js-lugar-estado sobe" style="--d:150ms"></div>
     <div class="garantias sobe" style="--d:200ms">
